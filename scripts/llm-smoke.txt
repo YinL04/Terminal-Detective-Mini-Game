@@ -1,0 +1,4 @@
+go dining
+go kitchen
+ask zhou_yi 晚饭后谁去厨房泡过茶？
+quit

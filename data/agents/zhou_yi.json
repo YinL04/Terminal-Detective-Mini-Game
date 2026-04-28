@@ -1,0 +1,15 @@
+{
+  "id": "zhou_yi",
+  "name": "周姨",
+  "role": "顾家旧宅管家",
+  "personality": "沉稳、忠诚、细心",
+  "is_killer": false,
+  "can_lie": false,
+  "known_facts": [
+    "顾明轩晚饭后进厨房泡过茶",
+    "顾承远晚饭后说过胃不舒服",
+    "停电时她在厨房找蜡烛",
+    "她没有看到外人进入宅邸"
+  ],
+  "allowed_lies": []
+}

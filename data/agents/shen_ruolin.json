@@ -1,0 +1,15 @@
+{
+  "id": "shen_ruolin",
+  "name": "沈若琳",
+  "role": "顾承远的私人秘书",
+  "personality": "谨慎、理性、有职业距离感",
+  "is_killer": false,
+  "can_lie": false,
+  "known_facts": [
+    "顾承远确实准备修改遗嘱",
+    "顾明轩可能会被排除在继承名单外",
+    "顾明轩有欠债传闻",
+    "停电前她在走廊听到书房里有争吵"
+  ],
+  "allowed_lies": []
+}

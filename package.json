@@ -1,0 +1,13 @@
+{
+  "name": "rainy-night-gramophone-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node cli.js",
+    "commands": "node cli.js --commands",
+    "replay": "node cli.js --script scripts/sample-playthrough.txt",
+    "smoke": "node cli.js --script scripts/llm-smoke.txt",
+    "check": "node --check cli.js"
+  }
+}

@@ -1,0 +1,23 @@
+status
+go study
+inspect desk
+inspect drawer
+inspect lock
+go hall
+go dining
+inspect phonebook
+go kitchen
+inspect sink
+ask zhou_yi 晚饭后谁去厨房泡过茶？
+go hall
+ask gu_mingxuan 晚饭后你有没有去厨房送茶？
+go corridor
+ask shen_ruolin 你在书房附近听到争吵了吗？
+timeline
+evidence
+accuse
+1
+1
+1
+
+quit

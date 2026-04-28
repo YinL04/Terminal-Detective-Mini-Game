@@ -1,0 +1,66 @@
+[
+  {
+    "id": "e_tea_stain",
+    "name": "书房茶渍",
+    "description": "书桌上有一圈新鲜茶杯水痕，但现场没有茶杯。",
+    "location": "study",
+    "tags": ["tea", "scene"],
+    "related_timeline_events": ["t_2135_death"]
+  },
+  {
+    "id": "e_kitchen_cup",
+    "name": "厨房茶杯",
+    "description": "茶杯藏在水槽下方，杯底残留红茶和轻微苦味。",
+    "location": "kitchen",
+    "tags": ["tea", "poison", "killer"],
+    "related_timeline_events": ["t_2142_hide_cup", "t_2135_death"]
+  },
+  {
+    "id": "e_will_draft",
+    "name": "遗嘱草稿",
+    "description": "顾承远准备修改遗嘱，顾明轩很可能被排除在继承名单外。",
+    "location": "study",
+    "tags": ["motive", "will"],
+    "related_timeline_events": ["t_2045_new_will"]
+  },
+  {
+    "id": "e_receipt",
+    "name": "古董交易收据",
+    "description": "收据显示顾明轩曾私下转卖顾承远的藏品。",
+    "location": "dining",
+    "tags": ["motive", "debt"],
+    "related_timeline_events": []
+  },
+  {
+    "id": "e_zhou_tea",
+    "name": "周姨证词：顾明轩泡茶",
+    "description": "周姨看见顾明轩晚饭后在厨房泡了一杯红茶。",
+    "location": "dialogue",
+    "tags": ["testimony", "tea"],
+    "related_timeline_events": ["t_2110_gu_tea"]
+  },
+  {
+    "id": "e_shen_argument",
+    "name": "沈若琳证词：书房争吵",
+    "description": "沈若琳在客房走廊听到顾明轩和顾承远在书房争吵。",
+    "location": "dialogue",
+    "tags": ["testimony", "argument"],
+    "related_timeline_events": ["t_2115_gu_study", "t_2120_argument"]
+  },
+  {
+    "id": "e_locked_room",
+    "name": "反锁的书房门",
+    "description": "书房门从内侧反锁，形成了看似密室的现场。",
+    "location": "study",
+    "tags": ["locked_room", "scene"],
+    "related_timeline_events": ["t_2130_locked"]
+  },
+  {
+    "id": "e_gramophone",
+    "name": "仍在播放的留声机",
+    "description": "留声机在发现尸体时仍播放旧唱片，误导了死亡时间判断。",
+    "location": "study",
+    "tags": ["time", "misdirection"],
+    "related_timeline_events": ["t_2135_death"]
+  }
+]

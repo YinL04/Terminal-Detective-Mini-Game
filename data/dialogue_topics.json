@@ -1,0 +1,42 @@
+[
+  {
+    "topic_id": "gu_denial",
+    "keywords": ["茶", "泡茶", "送茶", "厨房", "红茶"],
+    "npc_id": "gu_mingxuan",
+    "unlock_evidence": [],
+    "unlock_timeline_events": ["t_2110_gu_claim_living_room"],
+    "required_phase": "investigation"
+  },
+  {
+    "topic_id": "tea_sender",
+    "keywords": ["茶", "泡茶", "送茶", "厨房", "红茶", "顾明轩"],
+    "npc_id": "zhou_yi",
+    "unlock_evidence": ["e_zhou_tea"],
+    "unlock_timeline_events": ["t_2110_gu_tea"],
+    "required_phase": "investigation"
+  },
+  {
+    "topic_id": "study_argument",
+    "keywords": ["争吵", "声音", "书房", "听到", "顾明轩", "顾承远"],
+    "npc_id": "shen_ruolin",
+    "unlock_evidence": ["e_shen_argument"],
+    "unlock_timeline_events": ["t_2115_gu_study", "t_2120_argument"],
+    "required_phase": "investigation"
+  },
+  {
+    "topic_id": "will_change",
+    "keywords": ["遗嘱", "继承", "财产", "修改遗嘱"],
+    "npc_id": "shen_ruolin",
+    "unlock_evidence": [],
+    "unlock_timeline_events": ["t_2045_new_will"],
+    "required_phase": "investigation"
+  },
+  {
+    "topic_id": "antique_deal",
+    "keywords": ["古董", "交易", "收据", "藏品", "卖"],
+    "npc_id": "lu_jingyan",
+    "unlock_evidence": ["e_receipt"],
+    "unlock_timeline_events": [],
+    "required_phase": "investigation"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gu_mingxuan",
+    "name": "顾明轩",
+    "role": "死者侄子",
+    "description": "表面礼貌，内心焦虑，被遗嘱和债务逼到角落。",
+    "position": [250, 230]
+  },
+  {
+    "id": "shen_ruolin",
+    "name": "沈若琳",
+    "role": "私人秘书",
+    "description": "谨慎理性，知道遗嘱变动，也听见过书房争吵。",
+    "position": [820, 265]
+  },
+  {
+    "id": "lu_jingyan",
+    "name": "陆景言",
+    "role": "古董商人",
+    "description": "圆滑精明，和顾明轩有灰色古董交易。",
+    "position": [220, 515]
+  },
+  {
+    "id": "zhou_yi",
+    "name": "周姨",
+    "role": "管家",
+    "description": "沉稳忠诚，晚饭后看见顾明轩进厨房泡茶。",
+    "position": [560, 505]
+  }
+]

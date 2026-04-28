@@ -1,0 +1,14 @@
+{
+  "id": "lu_jingyan",
+  "name": "陆景言",
+  "role": "古董商人",
+  "personality": "圆滑、精明、避重就轻",
+  "is_killer": false,
+  "can_lie": false,
+  "known_facts": [
+    "顾明轩曾私下卖给他一件顾承远的藏品",
+    "顾承远最近可能发现了这件事",
+    "案发时他在餐厅附近打电话"
+  ],
+  "allowed_lies": []
+}

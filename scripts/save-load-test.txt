@@ -1,0 +1,7 @@
+go study
+inspect desk
+save test_slot
+go hall
+load test_slot
+status
+quit
